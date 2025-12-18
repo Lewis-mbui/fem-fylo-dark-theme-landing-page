@@ -136,6 +136,10 @@ h2 {
   font-size: 1.095rem;
 }
 
+a {
+  text-decoration: none;
+}
+
 /* BUTTONS */
 .btn {
   margin: 2rem 0;
@@ -154,4 +158,37 @@ h2 {
 
 .btn--full-width {
   width: 100%;
+}
+
+/* LINKS */
+.link {
+  color: var(--clr-teal-200);
+  display: inline-block;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.link::before {
+  content: '';
+  height: 1px;
+  background-color: var(--clr-teal-200);
+  position: absolute;
+  bottom: -4px;
+  right: 0;
+  left: 0;
+}
+
+.link::after {
+  content: '';
+  height: 16px;
+  width: 16px;
+  background-image: url(/assets/images/icon-arrow.svg);
+  background-position: center;
+  background-size: cover;
+  display: inline-block;
+  margin-left: 8px;
 }
