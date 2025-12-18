@@ -32,6 +32,20 @@
   src: url('/assets/fonts/raleway-v37-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+/* CUSTOM PROPERTIES */
+:root {
+--clr-navy-850: hsl(217, 28%, 15%);
+--clr-navy-900: hsl(218, 28%, 13%);
+--clr-navy-950: hsl(216, 53%, 9%);
+--clr-navy-800: hsl(219, 30%, 18%);
+
+--clr-teal-200: hsl(176, 68%, 64%);
+--clr-cyan-500: hsl(198, 60%, 50%);
+--clr-red-500: hsl(0, 100%, 63%);
+
+--clr-white: hsl(0, 0%, 100%);
+}
+
 /* RESET STYLES */
 /* Box sizing rules */
 *,
