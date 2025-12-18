@@ -100,3 +100,24 @@ svg {
     scroll-behavior: auto !important;
   }
 }
+
+body {
+  font-family: 'Open Sans';
+  font-size: .875rem;
+  text-align: center;
+  padding-inline: 2.5rem;
+}
+
+h1, h2 {
+  font-family: 'Raleway';
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: 1.375rem;
+}
+
+h2 {
+  font-size: 1.095rem;
+}
