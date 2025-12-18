@@ -135,3 +135,23 @@ h1 {
 h2 {
   font-size: 1.095rem;
 }
+
+/* BUTTONS */
+.btn {
+  margin: 2rem 0;
+  padding: .8rem 5rem;
+  display: block;
+  margin-inline: auto;
+  border-radius: 100vw;
+  border: none;
+  font-weight: 700;
+}
+
+.btn--accent {
+  background: linear-gradient(to right, var(--clr-teal-200), var(--clr-cyan-500));
+  color: var(--clr-white);
+}
+
+.btn--full-width {
+  width: 100%;
+}
