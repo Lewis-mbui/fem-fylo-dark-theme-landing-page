@@ -118,8 +118,8 @@ svg {
 body {
   font-family: 'Open Sans';
   font-size: .875rem;
-  text-align: center;
-  padding-inline: 2.5rem;
+  /* text-align: center;
+  padding-inline: 2.5rem; */
 }
 
 h1, h2 {
@@ -162,14 +162,10 @@ a {
 
 /* LINKS */
 .link {
-  color: var(--clr-teal-200);
-  display: inline-block;
-}
-
-.link {
   display: inline-flex;
   align-items: center;
   position: relative;
+  color: var(--clr-teal-200);
 }
 
 .link::before {
