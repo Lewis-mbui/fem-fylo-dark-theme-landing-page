@@ -188,3 +188,31 @@ a {
   display: inline-block;
   margin-left: 8px;
 }
+
+/* HEADER SECTION */
+.header {
+  background-color: var(--clr-navy-800);
+  display: flex;
+  padding-inline: 1rem;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.3rem;
+}
+
+.header__image {
+  width: 6rem;
+}
+
+.header__links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header a {
+  color: var(--clr-white);
+}
+
+.header a:hover,
+.header a:focus {
+  text-decoration: underline;
+}
