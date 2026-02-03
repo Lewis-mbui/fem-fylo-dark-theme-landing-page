@@ -44,6 +44,7 @@
 --clr-red-500: hsl(0, 100%, 63%);
 
 --clr-white: hsl(0, 0%, 100%);
+--clr-white-dark: hsl(0, 0%, 80%);
 }
 
 /* RESET STYLES */
@@ -120,6 +121,7 @@ body {
   font-size: .875rem;
   /* text-align: center;
   padding-inline: 2.5rem; */
+  background-color: var(--clr-navy-900);
 }
 
 h1, h2 {
@@ -195,8 +197,10 @@ a {
   display: flex;
   padding-inline: 1rem;
   justify-content: space-between;
+  align-items: center;
   gap: 1rem;
   padding-top: 1.3rem;
+  padding-bottom: 3.5rem;
 }
 
 .header__image {
@@ -215,4 +219,96 @@ a {
 .header a:hover,
 .header a:focus {
   text-decoration: underline;
+}
+
+@media (min-width: 32em) {
+  .header {
+    padding-bottom: 0;
+  }
+}
+
+/* HERO SECTION */
+.hero {
+  padding-inline: 2.5rem;
+  text-align: center;
+  color: var(--clr-white);
+  background: url('/assets/images/bg-curvy-mobile.svg'), linear-gradient(var(--clr-navy-800) 60%, var(--clr-navy-900) 40%);
+  background-repeat: no-repeat;
+  background-position: right bottom 11rem, center;
+  /* outline: 3px solid red */
+
+}
+
+.hero__image {
+  margin-inline: auto;
+}
+
+.hero__content p {
+  opacity: .8;
+  margin-top: 1rem;
+}
+
+@media (min-width: 32em) {
+  .hero {
+    background: url('/assets/images/bg-curvy-desktop.svg'), linear-gradient(var(--clr-navy-800) 95%, var(--clr-navy-900) 5%);
+    /* background-position: center, center; */
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding-top: 5rem;
+    padding-bottom: 1rem;
+    background-position: right bottom 2rem, center;
+    /* background-color: var(--clr-navy-800); */
+  }
+}
+
+/* FEATURES SECTION */
+.features {
+  color: var(--clr-white);
+}
+
+.features__wrapper {
+  padding-inline: 1.6rem;
+  padding-block: 2rem;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.features__grid {
+  display: grid;
+}
+
+
+.features__wrapper p {
+  color: var(--clr-white-dark);
+}
+
+.feature {
+  padding-block: 2.5rem;
+   text-align: center;
+}
+
+.feature__icon {
+  margin-inline: auto;
+  margin-bottom: 1.8rem;
+  height: 78px;
+}
+
+.feature h2 {
+  margin-bottom: .5rem;
+}
+
+@media (min-width: 37.5em) {
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 1.5rem;
+  }
+
+  .feature {
+    max-width: 350px;
+  }
+
+  .feature:nth-child(2n) {
+    justify-self: end;
+  }
 }
