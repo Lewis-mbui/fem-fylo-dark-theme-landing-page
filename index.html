@@ -8,14 +8,16 @@
   </head>
   <body>
     <header class="header">
-      <a href="/">
-        <img class="header__image" src="/assets/images/logo.svg" alt="Fylo" />
-      </a>
-      <ul role="list" class="header__links">
-        <li><a href="#">Features</a></li>
-        <li><a href="#">Team</a></li>
-        <li><a href="#">Sign In</a></li>
-      </ul>
+      <div class="wrapper header__wrapper">
+        <a href="/">
+          <img class="header__image" src="/assets/images/logo.svg" alt="Fylo" />
+        </a>
+        <ul role="list" class="header__links">
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Sign In</a></li>
+        </ul>
+      </div>
     </header>
 
     <main>
@@ -106,71 +108,87 @@
       </section>
 
       <section class="showcase">
-        <img
-          src="/assets/images/illustration-stay-productive.png"
-          alt=""
-          class="feature__icon"
-        />
-        <div class="showcase__content">
-          <h2>Stay productive, wherever you are</h2>
-          <p>
-            Never let location be an issue when accessing your files. Fylo has
-            you covered for all of your file storage needs.
-          </p>
-          <p>
-            Securely share files and folders with friends, family and colleagues
-            for live collaboration. No emai attachments required. No email
-            attachments required.
-          </p>
-          <a href="#" class="link">See how Fylo works</a>
+        <div class="showcase__wrapper wrapper">
+          <img
+            src="/assets/images/illustration-stay-productive.png"
+            alt=""
+            class="showcase__image"
+          />
+          <div class="showcase__content">
+            <h2>Stay productive, wherever you are</h2>
+            <p>
+              Never let location be an issue when accessing your files. Fylo has
+              you covered for all of your file storage needs.
+            </p>
+            <p>
+              Securely share files and folders with friends, family and
+              colleagues for live collaboration. No emai attachments required.
+              No email attachments required.
+            </p>
+            <a href="#" class="link showcase__link">See how Fylo works</a>
+          </div>
         </div>
       </section>
 
       <section class="testimonials">
-        <blockquote class="testimonial">
-          <p>
-            Fylo has improved our team productivity by an order of magnitude.
-            Since making the switch our teama has become a well-oiled
-            collaboration machine.
-          </p>
-          <footer class="testimonial__footer">
-            <img src="/assets/images/profile-1.jpg" alt="Satish Patel" />
-            <div class="testimonial__details">
-              <p class="testimonial__name">Satish Patel</p>
-              <p class="testimonial__position">Founder & CEO, Huddle</p>
-            </div>
-          </footer>
-        </blockquote>
+        <div class="wrapper testimonials__wrapper">
+          <blockquote class="testimonial quotes">
+            <p>
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our teama has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="testimonial__footer">
+              <img
+                src="/assets/images/profile-1.jpg"
+                alt="Satish Patel"
+                class="testimonial__image"
+              />
+              <div class="testimonial__details">
+                <p class="testimonial__name">Satish Patel</p>
+                <p class="testimonial__position">Founder & CEO, Huddle</p>
+              </div>
+            </footer>
+          </blockquote>
 
-        <blockquote class="testimonial">
-          <p>
-            Fylo has improved our team productivity by an order of magnitude.
-            Since making the switch our teama has become a well-oiled
-            collaboration machine.
-          </p>
-          <footer class="testimonial__footer">
-            <img src="/assets/images/profile-1.jpg" alt="Satish Patel" />
-            <div class="testimonial__details">
-              <p class="testimonial__name">Satish Patel</p>
-              <p class="testimonial__position">Founder & CEO, Huddle</p>
-            </div>
-          </footer>
-        </blockquote>
+          <blockquote class="testimonial">
+            <p>
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our teama has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="testimonial__footer">
+              <img
+                src="/assets/images/profile-2.jpg"
+                alt="Satish Patel"
+                class="testimonial__image"
+              />
+              <div class="testimonial__details">
+                <p class="testimonial__name">Bruce McKenzie</p>
+                <p class="testimonial__position">Founder & CEO, Huddle</p>
+              </div>
+            </footer>
+          </blockquote>
 
-        <blockquote class="testimonial">
-          <p>
-            Fylo has improved our team productivity by an order of magnitude.
-            Since making the switch our teama has become a well-oiled
-            collaboration machine.
-          </p>
-          <footer class="testimonial__footer">
-            <img src="/assets/images/profile-1.jpg" alt="Satish Patel" />
-            <div class="testimonial__details">
-              <p class="testimonial__name">Satish Patel</p>
-              <p class="testimonial__position">Founder & CEO, Huddle</p>
-            </div>
-          </footer>
-        </blockquote>
+          <blockquote class="testimonial">
+            <p>
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our teama has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="testimonial__footer">
+              <img
+                src="/assets/images/profile-3.jpg"
+                alt="Satish Patel"
+                class="testimonial__image"
+              />
+              <div class="testimonial__details">
+                <p class="testimonial__name">Iva Boyd</p>
+                <p class="testimonial__position">Founder & CEO, Huddle</p>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
       </section>
 
       <section class="cta">
