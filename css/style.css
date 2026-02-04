@@ -354,8 +354,9 @@ a {
 
 .testimonials__wrapper {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 2rem;
+  align-items: start;
 }
 
 .testimonial {
@@ -409,6 +410,82 @@ a {
 
 .testimonial__position {
   font-size: .7rem;
+}
+
+/* CTA */
+.cta {
+  padding-inline: 1rem;
+  color: var(--clr-white-dark);
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.cta__wrapper {
+  background-color: var(--clr-navy-800);
+  padding: 2rem 1.8rem;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.cta__title {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.cta__form {
+  display: grid;
+  row-gap: 1.5rem;
+  margin-top: 1.8rem;
+}
+
+.email-input {
+  border: none;
+  padding-block: .8rem;
+  padding-inline: 1.5rem;
+  border-radius: 100vw;
+  outline: 0;
+  width: 100%;
+}
+
+.email-input::placeholder {
+  font-size: .7rem;
+}
+
+.form-group.error .error-message {
+  display: block;
+}
+
+.error-message {
+  text-align: left;
+  margin-left: .8rem;
+  font-size: .6rem;
+  margin-top: .8ch;
+  color: red;
+  display: none;
+}
+
+.submit-button {
+  border: none;
+  padding-block: .8rem;
+  padding-inline: 1rem;
+  border-radius: 100vw;
+  font-weight: 700;
+
+  background: linear-gradient(to right, var(--clr-teal-200), var(--clr-cyan-500));
+  color: var(--clr-white);
+  cursor: pointer;
+}
+
+@media (min-width: 31.25em) {
+  .cta__form {
+    grid-template-columns: 3fr 2fr;
+    column-gap: 1.5rem;
+  }
+
+  .submit-button {
+    align-self: start;
+    justify-self: start;
+  }
 }
 
 /* UTILITY CLASSES */
