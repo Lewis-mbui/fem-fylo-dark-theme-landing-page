@@ -494,6 +494,9 @@ a {
   padding-inline: 1.6rem;
   color: var(--clr-white-dark);
   padding-block: 5rem;
+  box-shadow: 0 0 0 6rem var(--clr-navy-950);
+  position: relative;
+  z-index: -1;
 }
 
 .footer__grid {
@@ -528,7 +531,7 @@ a {
 
 .footer__icons {
   display: flex;
-  gap: .5rem;
+  gap: .7rem;
   justify-content: center;
 }
 
