@@ -199,16 +199,18 @@
             extremely generous. If you have any questions, our support team
             would be happy to help you.
           </p>
-          <form class="cta__form">
+          <form class="cta__form js-cta-form" novalidate>
             <div class="form-group">
               <input
                 placeholder="email@example.com"
-                class="email-input"
+                class="email-input js-email-input"
                 type="email"
                 name=""
                 id="email"
               />
-              <p class="error-message">Please enter a valid email address</p>
+              <p class="error-message js-error-message">
+                Please enter a valid email address
+              </p>
             </div>
 
             <button class="submit-button" type="submit">
@@ -288,5 +290,7 @@
         </div>
       </div>
     </footer>
+
+    <script src="scripts/index.js"></script>
   </body>
 </html>
