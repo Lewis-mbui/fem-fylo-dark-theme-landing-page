@@ -151,11 +151,18 @@ a {
   border-radius: 100vw;
   border: none;
   font-weight: 700;
+  cursor: pointer;
+  outline: 0;
 }
 
 .btn--accent {
   background: linear-gradient(to right, var(--clr-teal-200), var(--clr-cyan-500));
   color: var(--clr-white);
+}
+
+.btn--accent:hover,
+.btn--accent:focus {
+  background: linear-gradient(to right, var(--clr-teal-200), var(--clr-teal-200));
 }
 
 .btn--full-width {
@@ -167,13 +174,14 @@ a {
   display: inline-flex;
   align-items: center;
   position: relative;
-  color: var(--clr-teal-200);
+  --clr-link: var(--clr-teal-200);
+  color: var(--clr-link);
 }
 
 .link::before {
   content: '';
   height: 1px;
-  background-color: var(--clr-teal-200);
+  background-color: var(--clr-link);
   position: absolute;
   bottom: -4px;
   right: 0;
@@ -189,6 +197,11 @@ a {
   background-size: cover;
   display: inline-block;
   margin-left: 8px;
+}
+
+.link:hover,
+.link:focus {
+  --clr-link: var(--clr-white);
 }
 
 /* HEADER SECTION */
@@ -476,6 +489,12 @@ a {
   cursor: pointer;
 }
 
+.submit-button:hover,
+.submit-button:focus {
+  background: linear-gradient(to right, var(--clr-teal-200), var(--clr-teal-200));
+  outline: 0;
+}
+
 @media (min-width: 31.25em) {
   .cta__form {
     grid-template-columns: 3fr 2fr;
@@ -527,6 +546,11 @@ a {
   cursor: pointer;
 }
 
+.footer__links a:hover,
+.footer__links a:focus {
+  font-weight: 700;
+}
+
 .footer__links > * + * {
   margin-top: .5rem
 }
@@ -535,6 +559,10 @@ a {
   display: flex;
   gap: .7rem;
   justify-content: center;
+}
+
+.footer__icons a {
+  text-decoration: none;
 }
 
 .footer__icons-container {
@@ -547,6 +575,17 @@ a {
   fill: var(--clr-white);
   width: 1rem;
   height: 1rem;
+}
+
+.footer__icons-container:focus-within,
+.footer__icons-container:hover {
+  border: 1px solid var(--clr-teal-200);
+  outline: 0;
+}
+
+.footer__icons-container:focus-within svg,
+.footer__icons-container:hover svg {
+  fill: var(--clr-teal-200);
 }
 
 @media (min-width: 50em) {
@@ -564,6 +603,7 @@ a {
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 1rem auto;
     align-items: start;
+    column-gap: 2rem;
   }
 
   .contact:first-child {
