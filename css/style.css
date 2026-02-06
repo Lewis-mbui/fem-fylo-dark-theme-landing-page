@@ -77,8 +77,8 @@ html:focus-within {
 
 html,
 body {
-  min-height: 100%;
-  /* height: 100%; */
+  /* min-height: 100%; */
+  height: 100%;
 }
 
 /* Set core body defaults */
@@ -502,12 +502,13 @@ a {
 .footer__grid {
   display: grid;
   row-gap: 4rem;
+  margin-top: 3rem;
 }
 
 .contacts {
   display: grid;
-  row-gap: 1rem;
-  margin-top: 3rem;
+  gap: 1rem;
+  /* margin-top: 3rem; */
 }
 
 .contact {
@@ -518,11 +519,12 @@ a {
 
 .footer__nav {
   display: grid;
-  row-gap: 2rem;
+  gap: 2rem;
 }
 
 .footer__links a {
   color: var(--clr-white-dark);
+  cursor: pointer;
 }
 
 .footer__links > * + * {
@@ -545,6 +547,32 @@ a {
   fill: var(--clr-white);
   width: 1rem;
   height: 1rem;
+}
+
+@media (min-width: 50em) {
+  .footer__grid {
+    grid-template-columns: 3fr 1fr 1fr;
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .footer__grid > * {
+    /* outline: 2px solid red; */
+  }
+
+  .contacts {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1rem auto;
+    align-items: start;
+  }
+
+  .contact:first-child {
+    grid-row: span 2;
+  }
+
+  .footer__nav {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* UTILITY CLASSES */
